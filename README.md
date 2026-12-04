@@ -54,6 +54,11 @@ To create the solid model from given drawing and section the solid model
 
 .
 
+
+.
+
+.
+
 <img width="810" height="658" alt="image" src="https://github.com/user-attachments/assets/2ca7bb04-506a-493f-a438-3b3ce81fc940" />
 .
 
